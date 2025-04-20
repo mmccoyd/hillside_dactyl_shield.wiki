@@ -24,3 +24,34 @@ But check the data sheet and PCBA placement and rotation.
     -   Larger 0805
         -   22 uF is likely way more than needed.
 
+
+## JST
+
+I've not had it fabricated with a JST, but these seem the options.
+
+C157932 S2B-PH-K-S-GW
+C173752 S2B-PH-K-S(LF)(SN)  *** Listed this one for PCBA, semi randomly.
+C265016 S2B-PH-K(LF)(SN)   (LF) likely low force
+
+C160237 S2B-PH-KL(LF)(SN)    out of stock
+C594993 S2B-PH-K-R(LF)(SN)   out of stock
+
+First S is side insert, PH is the size, K likely K leg punch,
+
+## USB-C split
+
+C165948  very common HRO 31-M-12
+    PCBA Type Economic and Standard
+
+Contacts: 16P  The fewest without getting rare
+Mounting type: Horizontal attach
+
+## Reset switch
+
+ALPSALPINE SKHLLCA010
+- [Mouser](https://www.mouser.com/ProductDetail/Alps-Alpine/SKHLLCA010?qs=fMKjfF2mFogk8dEMAujHpg%3D%3D)
+- JLC  .78 ea, out of stock
+
+
+APEM MJTP1117 with JLC part number C20616203, with unit price $0.04,
+but they tend to be out of stock.

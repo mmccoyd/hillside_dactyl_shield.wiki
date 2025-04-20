@@ -1,7 +1,7 @@
 # MCU options
 
-The intended MCU's for this shield are the 
-    Nice!nano wireless and ProMicro RP2040 wired.
+The Nice!Nano wireless and ProMicro RP2040 wired
+are the intended MCU's for this shield.
 
 ## Some relevant specs
 

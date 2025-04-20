@@ -1,11 +1,10 @@
 # Export for fabrication
 
 You can ignore this if you use the release files.
+They are my notes for building fabrication files or a release.
 
-Exporting from source for fabrication involves
+## Creating both four and two layer versions
 
--   GitHub action to create Gerber and PCBA files using KiBot files in bin/.
--   Download the Gerber results from GitHub
--   Rotate the LED transistor manually.
-    It is not rotating properly, so need to set to 180 manually.
--   Order at JLCPCB
+-   Pushing to GitHub triggers a build action of the Gerber, PCBA, and image
+    files driven by a KiBot configuration file in bin/.
+-   Download the build result zip containing both versions.

@@ -1,12 +1,18 @@
 # Bare LED circuit resistors
 
-We need resistors for
+We used
 
+-   LED limit: 3x 33Ω, 0805, 125mW, C17634
+-   Gate: 300Ω, 0603, 100mW, C23025
+-   Pull down: 10kΩ, 0603, 100W, C25804
+
+They are for
+
+-   LED current limiting
+    -   1/8 watt ~76 Ω SMT or through-hole
 -   MOSFET gate 1/10 watt
     -   100 Ω SMT 0603 anti-ringing
     -   ~10k–100k Ω SMT 0603 pull down
--   LED current limiting
-    -   1/4 watt ~76 Ω SMT or through-hole
 
 ## LED resistor
 
@@ -16,7 +22,7 @@ Dual SMT and through-hole footprints allow factory PCBA SMT assembly,
 ### Watt rating: 125 mW SMT 0805, with through-hole allowing more
 
 The resistor must handle 34 mW (20 mAh x 1.7 v).
-As most 5 mm LEDs have a max draw of 20 mAh and a 1.6 volt or more drop.
+Because most 5 mm LEDs have a max draw of 20 mAh and a 1.6 volt or more drop.
 Leaving a drop of at most 1.7 for the resistor.
 
 Over sizing by three gives a 100 mW resistor, 
@@ -44,17 +50,23 @@ This is how it compares with other options, assuming a target of 17 mA:
 
 The MOSFET gate resistors are SMT as they don't depend on the LED chosen.
 
-## Physical size (typical) and availability
+## JLCPCB part sizes and available Ω's
 
 ### SMT
 
-JLC basic part resistors, all of which are uni-royal 
+Basic part resistors, all of which are uni-royal 
 
--   0402 63mW 50v, 30 basics — minimum size for economic PCBA
--   0603 100mW 75v, 80 basics — good PCBA size, but soldering is hard
-    -   many
+-   0402 63mW 50v, 30 basics
+    —   smallest size for economic PCBA
+-   0603 100mW 75v, 80 basics
+    -   many available
+    -   300Ω C23025
+    -   10kΩ C25804
+    —   good PCBA size, but soldering is hard
 -   0805 125mW 150v, 57 basics
-    -   0, 4.7, 5.1, 10, 20, 33, 100, 150, 470, 1k, 2k, 10k, 22k, 100k 
+    -   0 (C17477), 4.7, 5.1, 10, 20, 
+    -   33 (C17634), 
+    -   100 (C17408), 150, 470, 1k, 2k, 10k, 22k, 100k 
 -   1206 250mW 200v, 15 basics
     -   0, 1, 10, 20, 22, 100, 120, 300, 1k, 2k, 4.7k, 10k, 100k, 1M
 
@@ -67,3 +79,5 @@ JLC basic part resistors, all of which are uni-royal
 
 [Resistor Tutorial](https://www.electronics-tutorials.ws/resistor/res_3.html)
 [Ohm's Law Calculator](https://www.calculator.net/ohms-law-calculator.html)
+
+[JLC parts](https://jlcpcb.com/parts/2nd/Resistors/Chip_Resistor_Surface_Mount_2980)

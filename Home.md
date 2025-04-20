@@ -1,23 +1,21 @@
 # Wiki
 
-The main pages to look at are
+People ordering as-is should look at
 
-- Features
-- Parts
-- Four or two layer board
-- Ordering
-- Assembly
+-   [User Ordering](./User%20Ordering)
 
-If you will add LEDs, look at 
+Assembly
 
-- LED design
+Most everything on the board itself is PCBA or very simple.
+General information on soldering keyboard parts onto a PCB is covered
+in fair depth in the
+    [Hillside series wiki](https://github.com/mmccoyd/hillside/wiki).
+Wiring the board into a Dactyl is covered in the
+    not yet released [Hillside Dactyl 50 wiki].
 
-## Ordering
+TODO
 
-I've ordered it from JLCPCB with success.
-Though I've not yet had them do the PCBA parts on it.
-
-
-
+Many of the other pages are still very rough.
+I'll work at smoothing this out.
 Some of these pages get into the internal weeds of my design notes,
   but that may be helpful to anyone extending this.

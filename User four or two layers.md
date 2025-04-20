@@ -1,45 +1,26 @@
 # Four or two layer PCB
 
-The board is designed as a four layer board,
-but xxx 
-with more signal noise. 
+The board is designed as a four layer board
+    for reliable SPI connection to the LEDs or display
+    without spurious emissions.
+But it can be fabricated as a two layer board
+    with full connections but more spurious signal noise and emissions. 
+As a keyboard it should work just fine either way.
+But other devices nearby may notice what the two layer version is doing
+    from its greater electronic pollution.
 
-# Two layer board option
+Building as a two layer board reduces the fabrication cost
+  from around \$50 to around \$12, for small batches.
+Adding PCBA still adds $37 or more to that.
 
-The four layer board construction,
-  used for reliable SPI without spurious emissions,
-  is expensive when done in small numbers.
-However, a two layer option is available
-  that supports the core bits of:
-  power, ground, MCU, key matrix, and battery or split.
-Building as a two layer board reduces the PCB cost
-  from around $50 to around $12.
-Adding PCBA still adds $37 or more to that,
+## Layer count indicator
 
-## What the two layer option provides
-
-The MCU has dedicated power and ground tracks,
-  and the key matrix doesn't care so should still be fine.
-
-Specifically:
-
-- Power and ground have dedicated tracks on the outer (two layer)
-  copper layers from the battery or the split to the MCU.
-- That power and ground routing includes the
-  split protection circuits and reset.
-- The key matrix signals have dedicated out (column)
-  and back (row) traces already.
-
-Other things such as the LED, display, and whatever is connected to
-  the Vic connector will not work with a two layer board.
-This is because SPI with fast switching signal edges wants an unbroken
-  return ground path right next to or under the signal path,
-  and the top and bottom layers are not laid out to provided that.
-
-## Ordering as a two layer board
-
-On the initial PCB order screen,
-  change the layer count from four to two
-  after uploading the Gerber files.
-JLC staff may query you as to whether you really meant to do that,
-  as the uploaded files include all four layers.
+You can see if a board was build with two or four layers by looking
+    about the MCU area.
+The outer silkscreen is removed to show the bare PCB material in two bars
+  on the front and back.
+Between the bars, the outer copper layers are removed.
+On a two layer board, a light placed on the back of the board
+  should shine clearly through two clear bar-shaped areas.
+On a four layer board, the light should shine clearly through only one bar,
+  as the inner copper layers cover one bar but not both.

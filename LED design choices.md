@@ -2,7 +2,7 @@
 
 Much of this is just basic bare LED design.
 
-## Only LEDs driveable with 3.3 v logic/power, thus mostly no bare blue LEDs.
+## Only LEDs driveable with 3.3v, thus no bare blue LEDs.
 
 For simplicity, and it is sufficient for both bare red or smart LEDs.
 

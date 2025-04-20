@@ -1,4 +1,4 @@
-# Examples of keyboards with dumb LEDs
+# Examples of keyboards with bare LEDs
 
 
 ##  [Klotz 0.2](https://github.com/GEIGEIGEIST/KLOTZ/tree/main)
@@ -27,16 +27,16 @@ Back light
 
 Power run through transistor.
 
-    -   A 5v logic board
-    -   3.3v -> LED -> 100 Ω -> transistor -> GND, pwm pin with 4.7k pull down
-    -   no gate resistor
-    -   7x led resistor pairs in parallel
-    -   LED 0603 white
-    -   Transistor AO3416A SOT-23-3 FET N-Channel
-        -   20 V max drain-source
-        -   6.5A (Ta) max drain current continuous (25° C)
-        -   1.4W (Ta) power dispersion 
-        -   Gate threshold 0.4, 0.7, 1.1 V
+-   A 5v logic board
+-   3.3v -> LED -> 100 Ω -> transistor -> GND, pwm pin with 4.7k pull down
+-   no gate resistor
+-   7x led resistor pairs in parallel
+-   LED 0603 white
+-   Transistor AO3416A SOT-23-3 FET N-Channel
+    -   20 V max drain-source
+    -   6.5A (Ta) max drain current continuous (25° C)
+    -   1.4W (Ta) power dispersion 
+    -   Gate threshold 0.4, 0.7, 1.1 V
 
 Typical Fall Time (ns) 2240
 Typical Rise Time (ns) 328

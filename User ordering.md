@@ -1,12 +1,14 @@
 # Ordering
 
-I've ordered it at JLC. The steps are:
+I've ordered it at JLC, and these are the steps for that.
 
 ## PCB
 
--   Board
+Upload the Gerbers.zip to [JLCPCB](https://cart.jlcpcb.com) into the "Add gerber file".
+
+-   Base
     -   (Material: FR-4)
-    -   (Layers: 4)
+    -   Layers: 4   (or 2 for the two layer version)
     -   (Type: Industrial/Consumer)
 -   PCB spec
     -   Different designs: 2
@@ -14,14 +16,26 @@ I've ordered it at JLC. The steps are:
     -   (Thickness: 1.6 mm. Optionally 1.0 or 1.2 mm, but little reason to)
     -   (Color: green. The only choice for an economical 4 layer PCBA board)
     -   (Material: standard)
-    -   Surface finish: 
+    -   Surface finish: Any. No technical need for ENIG for a keyboard.
 -   High-spec options
     -   (Impedance Control: No. It isn't needed for such short SPI use)
-    -   Confirm production file: yes
+    -   Confirm production file: yes   (Net necessary, but a good check point)
     -   Mark on PCB (order number): specify location
-- cost: $52  (if it were two layers without SPI display it would be only $12)
+
+### Cost of PCB
+
+-   \$12 two layer (Base \$2, two design \$11, confirm +1)
+-   \$45 four layer (Base \$7, two design \$44, confirm +1, lead free +5)
 
 ## PCBA
+
+If you want a wireless split with just keys and a display,
+    you can skip all the PCBA and just hand solder the reset and battery
+    switches and the battery JST.
+
+## Order process
+
+## First page
 
 -   (PCB Type: Economic)
 -   (Side: Top)
@@ -39,27 +53,53 @@ Upload the bill of material and position files from
 
 ### Deselect unneeded components
 
-Some parts are rather expensive to have the fab install,
-  and others you may not need if you are not doing a wired split.
+Some parts are rather expensive to have PCBA installed,
+  and others you might not need based on your use.
 
-The biggest cost saving is to skip using PCBA for the
-  battery and LED power switches.
-They are easy to solder by hand and I would recommend that.
-Done with PCBA, they require the more expensive Standard PCBA process,
-  not just the Economic one.
+#### Components easy to hand solder
 
-If you will never use the breakouts for a wired split,
-  you can eliminate some costs by not fitting those parts.
-These are the: USB_C, SRV05, Ferrite Bead, Fuse, and ESD5Z5V0.
-All of which are listed as extended parts.
+I would always consider skipping PCBA of the switches, as they are
+    easy through-hole components to solder.
+To PCBA them requires the more expensive Standard PCBA process.
+
+-   SWxx1 Battery
+-   SWxx2 Reset
+-   SWxx3 LED
+
+You could also skip the easy battery JST and hand solder it.
+
+-   Jxx1 JST
+
+#### Components hard to hand solder
+
+If you don't ever want a wired split, you can skip the wired split parts.
+All of them are listed as extended parts, not basic ones.
+
+-   Jxx2  Split USB_C
+-   Uxx1  SRV05 ESD
+-   FBxx2 Ferrite Bead
+-   Fxx1  Fuse
+-   Dxx1  ESD5Z5V0 diode
 
 That leaves just the Vic connector as an extended cost part.
-Which you also may not need.
+Which you also may not need as there is a duplicate header for the display.
+
+-   Jxx8 Vic
+
+The parts for LED support are fairly cheap.
+If you're doing PCBA, I would include them.
+
+-   Qxx1  AO3400A transistor for the bare LED
+-   Rxxx  resistors
+-   Cxxx  capacitors
 
 Staying with the Economic PCBA,
   you'll get a warning about it missing data for any components you deselect,
   which is fine.
 
-### Cost
+### Cost of PCBA
 
-- $37
+-   \$0  if skip the PCBA
+-   \$20 for setup costs and LED support
+-   \$46 for all (split, LED, Vic) except the switches
+-   \$90 for all PCBA components
