@@ -4,7 +4,9 @@ I've ordered it at JLC, and these are the steps for that.
 
 ## PCB
 
-Upload the Gerbers.zip to [JLCPCB](https://cart.jlcpcb.com) into the "Add gerber file".
+From the release files, pick the two or four layer folder.
+Upload the `xxx_compress.zip` file with the Gerbers to 
+[JLCPCB](https://cart.jlcpcb.com) into the "Add gerber file".
 
 -   Base
     -   (Material: FR-4)
@@ -35,7 +37,7 @@ If you want a wireless split with just keys and a display,
 
 ## Order process
 
-## First page
+### First page
 
 -   (PCB Type: Economic)
 -   (Side: Top)
@@ -73,7 +75,7 @@ You could also skip the easy battery JST and hand solder it.
 #### Components hard to hand solder
 
 If you don't ever want a wired split, you can skip the wired split parts.
-All of them are listed as extended parts, not basic ones.
+All of them are listed as extended parts, which are more expensive.
 
 -   Jxx2  Split USB_C
 -   Uxx1  SRV05 ESD
@@ -82,12 +84,12 @@ All of them are listed as extended parts, not basic ones.
 -   Dxx1  ESD5Z5V0 diode
 
 That leaves just the Vic connector as an extended cost part.
-Which you also may not need as there is a duplicate header for the display.
+You may not need it as the display has a duplicate header.
 
 -   Jxx8 Vic
 
-The parts for LED support are fairly cheap.
-If you're doing PCBA, I would include them.
+The LED support parts are fairly cheap.
+If you're doing PCBA, I would always include them.
 
 -   Qxx1  AO3400A transistor for the bare LED
 -   Rxxx  resistors
@@ -99,7 +101,7 @@ Staying with the Economic PCBA,
 
 ### Cost of PCBA
 
--   \$0  if skip the PCBA
+-   \$0  if skipping PCBA
 -   \$20 for setup costs and LED support
 -   \$46 for all (split, LED, Vic) except the switches
 -   \$90 for all PCBA components

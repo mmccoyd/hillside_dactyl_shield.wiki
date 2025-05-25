@@ -17,7 +17,7 @@ Right now the only path from split shield ground to earth ground is through
   the MCU's logic ground.
 For now that will have to suffice.
 
-## Four layer board
+## Four layer board, though with complete two layer routing
 
 - As a non electrical engineer, routing SPI on mirrored boards
   is much simpler with four layers,
@@ -27,7 +27,7 @@ For now that will have to suffice.
   thought not proportionally as much more when already using PCBA.
   The PCB part of the cost does go up considerably,
   but from minimal to on par with the PCBA costs for small runs.
-- A less capable two layer option is offered as a compromise.
+- A two layer option is offered as a compromise.
 
 ## No extra RAW/Bat+ capacitors, due to USB in rush limit
 
@@ -67,13 +67,12 @@ But no certified [Vik](https://github.com/sadekbaroudi/vik/tree/master)
 High speed for Nice!Nano and ATmega32U4 are on different rows.
 The 2040 supplants the ATmega32U4 anyway.
 
-## External switches header, as columns 0, 4, 5 and rows 4 or 5
+## External switches header, as columns 0, 4, 5 and row 3
 
 Sometimes foot switches are essential or can ease work on injured hands!
 The columns skipped are the existing utility row keys plus just left of them
   which some people might add to the utility row based on their thumb cluster location.
-An option of using row 4 or 5 gives a choice between full or partial:
-  utility, external or number/macro keys sets.
+We had an option of what row to use, but the complexity seems unneeded.
 
 ## External switches header used, not TRRS jack, as space by board is tight
 
@@ -82,15 +81,14 @@ Plugging directly to the board would be nice, but threading an angled
 A header provides a clean option for external switches,
   but that likely needs a larger or taller case.
 
-## Split USB routes just D+, to simplify ESD
+## Split USB routes just D+ and D- as ZMK uses duplex split
 
-The stock firmware only needs one data line.
-The downside is anything exotic needs to modify the split circuit,
-  but exotic is rarer and some mods are reasonable.
+The downside is a little more complexity.
 
-## Split USB shield only connected to a mount hole pad
+## Split USB shield grounded, but with a jumper
 
-None of the MCU's offer a shield ground out of the keyboard.
+Connected is the spec, so we follow it.
+Yet none of the MCU's offer a shield ground out of the keyboard.
 So there is nowhere else to go except for the logic ground.
 
 ## Didn't use shift registers for more pins, as matrix scan is more important
@@ -98,7 +96,7 @@ So there is nowhere else to go except for the logic ground.
 To avoid the matrix scan sharing a bus with the display,
 a SIPO shift register isn't used to create more pins.
 
-## Ports 0 and 1 are used for input, despite slight power cost
+## Both ports 0 and 1 are used for input, despite slight power cost
 
 Reworking for one port can wait for some dongle mode.
 Reworking all those traces currently looks too painful.
